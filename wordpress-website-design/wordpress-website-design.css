@@ -371,6 +371,51 @@
     margin: 0 0 8px;
 }
 
+.service-process {
+    border-top: 1px solid var(--service-line);
+    background: #091523;
+}
+
+.process-item {
+    position: relative;
+    height: 100%;
+    min-height: 230px;
+    padding: 28px;
+    border: 1px solid var(--service-line);
+    border-radius: 8px;
+    background: rgba(13, 26, 44, 0.72);
+    transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.process-item > span {
+    display: block;
+    margin-bottom: 34px;
+    color: var(--service-blue);
+    font-family: "Manrope", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.process-item h3 {
+    margin: 0 0 10px;
+    color: var(--service-text);
+    font-size: 1.08rem;
+    font-weight: 800;
+}
+
+.process-item p {
+    margin: 0;
+    color: var(--service-muted);
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.process-item:hover {
+    transform: translateY(-5px);
+    border-color: rgba(104, 180, 255, 0.38);
+    background: var(--service-panel-light);
+}
+
 .service-why {
     border-top: 1px solid var(--service-line);
 }
@@ -406,6 +451,163 @@
 
 .why-list h3 {
     margin: 0 0 5px;
+}
+
+.service-projects {
+    border-top: 1px solid var(--service-line);
+}
+
+.service-project-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--service-line);
+    border-radius: 8px;
+    background: rgba(13, 26, 44, 0.72);
+}
+
+.project-image {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    background: var(--service-panel-light);
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms ease;
+}
+
+.project-view {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--service-blue);
+    color: var(--service-bg);
+}
+
+.service-project-card:hover .project-image img {
+    transform: scale(1.03);
+}
+
+.project-details {
+    padding: 28px;
+}
+
+.project-category {
+    margin-bottom: 10px;
+    color: var(--service-blue);
+    font-family: "Manrope", sans-serif;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.project-details h3 {
+    margin: 0 0 10px;
+    color: var(--service-text);
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.project-details p {
+    margin: 0 0 18px;
+    color: var(--service-muted);
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.project-details > a,
+.projects-more a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--service-blue);
+    font-size: 0.86rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.project-details > a i,
+.projects-more i {
+    transition: transform 180ms ease;
+}
+
+.project-details > a:hover i,
+.projects-more a:hover i {
+    transform: translateX(4px);
+}
+
+.projects-more {
+    margin-top: 36px;
+    text-align: center;
+}
+
+.service-faq {
+    border-top: 1px solid var(--service-line);
+}
+
+.service-faq h2 {
+    margin: 16px 0 0;
+    color: var(--service-text);
+    font-size: clamp(2rem, 4vw, 3.45rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.08;
+}
+
+.service-faq > .container > .row > div:first-child > p {
+    margin-top: 20px;
+    color: var(--service-muted);
+}
+
+.service-faq .accordion {
+    display: grid;
+    gap: 12px;
+}
+
+.service-faq .accordion-item {
+    overflow: hidden;
+    border: 1px solid var(--service-line);
+    border-radius: 8px;
+    background: rgba(13, 26, 44, 0.55);
+    color: var(--service-muted);
+}
+
+.service-faq .accordion-header {
+    margin: 0;
+}
+
+.service-faq .accordion-button {
+    padding: 20px 22px;
+    background: transparent;
+    box-shadow: none;
+    color: var(--service-text);
+    font-size: 0.98rem;
+    font-weight: 800;
+}
+
+.service-faq .accordion-button:not(.collapsed) {
+    background: rgba(104, 180, 255, 0.06);
+    color: var(--service-text);
+}
+
+.service-faq .accordion-button::after {
+    filter: brightness(0) saturate(100%) invert(74%) sepia(35%) saturate(935%)
+        hue-rotate(183deg) brightness(103%) contrast(101%);
+}
+
+.service-faq .accordion-body {
+    padding: 0 22px 20px;
+    color: var(--service-muted);
+    font-size: 0.88rem;
+    line-height: 1.75;
 }
 
 .service-cta {
