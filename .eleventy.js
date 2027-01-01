@@ -21,6 +21,7 @@ module.exports = function (eleventyConfig) {
 		"favicon.svg",
 		"project.webp",
 		"robots.txt",
+		"_redirects",
 		"style.css",
 		"blog/blog.css",
 		"wordpress-website-design/wordpress-website-design.css",
