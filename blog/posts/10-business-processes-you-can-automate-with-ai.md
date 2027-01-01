@@ -13,7 +13,7 @@ tags:
   - Productivity
   - Digital Transformation
   - Small Business Technology
-image: /media/ai-business-automation-2027.svg
+image: /media/ai-business-automation-2027.svg?v=20270101
 imageAlt: "AI business automation and workflow management in 2027"
 date: 2027-01-01
 updated: 2027-01-01
