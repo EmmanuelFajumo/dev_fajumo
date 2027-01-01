@@ -81,24 +81,27 @@ button:focus-visible {
 }
 
 .nav-bg {
-	position: sticky;
-	top: 0;
-	z-index: 20;
 	padding: 12px max(5vw, 20px) !important;
 	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 	background: rgba(7, 17, 31, 0.84);
 	backdrop-filter: blur(18px);
 }
 
+.site-header {
+	position: sticky;
+	top: 0;
+	z-index: 20;
+}
+
 .nav-bg > div {
 	padding: 0;
 }
 
-.mainbody .navbar {
+.site-header .navbar {
 	padding: 0;
 }
 
-.mainbody .navbar-brand.logo {
+.site-header .navbar-brand.logo {
 	display: inline-flex;
 	align-items: center;
 	gap: 10px;
@@ -109,7 +112,7 @@ button:focus-visible {
 	transition: opacity 180ms ease, transform 180ms ease;
 }
 
-.mainbody .navbar-brand.logo:hover {
+.site-header .navbar-brand.logo:hover {
 	transform: translateY(-1px);
 	opacity: 0.88;
 }
@@ -149,13 +152,13 @@ button:focus-visible {
 	color: var(--blue-bright);
 }
 
-.mainbody .navbar-nav {
+.site-header .navbar-nav {
 	width: auto !important;
 	gap: clamp(14px, 3vw, 38px);
 	margin: 0 auto;
 }
 
-.mainbody .navbar .nav-cta {
+.site-header .navbar .nav-cta {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -172,14 +175,14 @@ button:focus-visible {
 	transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
 
-.mainbody .navbar .nav-cta:hover {
+.site-header .navbar .nav-cta:hover {
 	transform: translateY(-1px);
 	border-color: #f3cd69;
 	background: #f3cd69;
 	color: #111827;
 }
 
-.mainbody .nav-link {
+.site-header .nav-link {
 	padding: 10px 0 !important;
 	color: #c1cee0;
 	font-family: "DM Sans", sans-serif;
@@ -187,24 +190,24 @@ button:focus-visible {
 	transition: color 180ms ease;
 }
 
-.mainbody .nav-link:hover,
-.mainbody .nav-link:focus-visible {
+.site-header .nav-link:hover,
+.site-header .nav-link:focus-visible {
 	color: var(--blue-bright);
 }
 
-.mainbody .services-nav-item .nav-link {
+.site-header .services-nav-item .nav-link {
 	border: 0;
 	background: transparent;
 	font-family: "DM Sans", sans-serif;
 	font-size: 0.95rem;
 }
 
-.mainbody .services-nav-item .nav-link::after {
+.site-header .services-nav-item .nav-link::after {
 	margin-left: 7px;
 	vertical-align: 0.16em;
 }
 
-.mainbody .services-dropdown {
+.site-header .services-dropdown {
 	min-width: 260px;
 	margin-top: 12px;
 	padding: 7px;
@@ -214,7 +217,7 @@ button:focus-visible {
 	box-shadow: 0 16px 38px rgba(2, 8, 16, 0.4);
 }
 
-.mainbody .services-dropdown .dropdown-item {
+.site-header .services-dropdown .dropdown-item {
 	padding: 10px 12px;
 	border-radius: 5px;
 	color: #c1cee0;
@@ -225,17 +228,17 @@ button:focus-visible {
 	transition: color 160ms ease, background 160ms ease;
 }
 
-.mainbody .services-dropdown .dropdown-item:hover,
-.mainbody .services-dropdown .dropdown-item:focus {
+.site-header .services-dropdown .dropdown-item:hover,
+.site-header .services-dropdown .dropdown-item:focus {
 	background: rgba(78, 165, 255, 0.12);
 	color: var(--blue-bright);
 }
 
-.mainbody .navbar-toggler {
+.site-header .navbar-toggler {
 	border-color: var(--line);
 }
 
-.mainbody .navbar-toggler-icon {
+.site-header .navbar-toggler-icon {
 	filter: invert(1);
 }
 
@@ -1557,11 +1560,11 @@ button:focus-visible {
 		padding-left: 20px !important;
 	}
 
-	.mainbody .navbar-collapse {
+	.site-header .navbar-collapse {
 		padding: 14px 0 4px;
 	}
 
-	.mainbody .navbar-nav {
+	.site-header .navbar-nav {
 		align-items: flex-start;
 		gap: 4px;
 	}

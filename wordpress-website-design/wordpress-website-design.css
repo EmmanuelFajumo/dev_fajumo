@@ -635,28 +635,6 @@
     margin: 18px 0 26px;
 }
 
-.service-footer {
-    padding: 28px 0;
-    border-top: 1px solid var(--service-line);
-    color: #7f94ad;
-}
-
-.service-footer p {
-    margin: 0;
-    color: inherit;
-    font-size: 0.78rem;
-}
-
-.service-footer a {
-    color: #cbd8e8;
-    font-size: 0.78rem;
-    text-decoration: none;
-}
-
-.service-footer i {
-    margin-left: 5px;
-    color: var(--service-blue);
-}
 
 .reveal {
     opacity: 0;

@@ -17,17 +17,13 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/fontawesome/css/all.css">
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
 	<link rel="stylesheet" href="/style.css">
 	<link rel="stylesheet" href="/blog/blog.css">
 </head>
 <body class="blog-page">
-	<header class="blog-header">
-		<a class="blog-brand" href="/" aria-label="Emmanuel Fajumo home">
-			<span class="blog-brand-mark" aria-hidden="true">F</span>
-			<span>Fajumo <small>DEV</small></span>
-		</a>
-		<a class="blog-home-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
-	</header>
+	{% include "partials/site-header.njk" %}
 
 	<main class="blog-main blog-article-main">
 		<article class="blog-article">
@@ -43,9 +39,8 @@
 		</article>
 	</main>
 
-	<footer class="blog-footer">
-		<a href="/">← Back to Emmanuel's portfolio</a>
-		<p>© 2026 Emmanuel Fajumo</p>
-	</footer>
+	{% set footerCtaHref = "/#contact" %}
+	{% include "partials/site-footer.njk" %}
+	<script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

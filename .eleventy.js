@@ -18,15 +18,15 @@ module.exports = function (eleventyConfig) {
 	[
 		"about.html",
 		"favicon.svg",
-		"index.html",
 		"project.webp",
 		"robots.txt",
 		"style.css",
 		"blog/blog.css",
+		"wordpress-website-design/wordpress-website-design.css",
+		"wordpress-website-design/wordpress-website-design.js",
 		"bootstrap",
 		"fontawesome",
-		"media",
-		"wordpress-website-design"
+		"media"
 	].forEach((path) => eleventyConfig.addPassthroughCopy(path));
 
 	return {
