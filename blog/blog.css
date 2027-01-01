@@ -1,0 +1,240 @@
+.blog-page {
+	min-height: 100vh;
+	background:
+		radial-gradient(ellipse at 82% 0, rgba(19, 103, 180, 0.13), transparent 36%),
+		var(--night);
+	color: var(--ink);
+}
+
+.blog-header,
+.blog-main,
+.blog-footer {
+	width: min(100% - 48px, 980px);
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.blog-header {
+	display: flex;
+	min-height: 86px;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	border-bottom: 1px solid var(--line);
+}
+
+.blog-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 11px;
+	color: var(--ink);
+	font-family: "Manrope", sans-serif;
+	font-size: 1.08rem;
+	font-weight: 800;
+	text-decoration: none;
+}
+
+.blog-brand-mark {
+	display: grid;
+	width: 40px;
+	height: 40px;
+	place-items: center;
+	border: 1px solid var(--blue);
+	border-radius: 12px;
+	background: var(--surface-raised);
+	color: var(--blue-bright);
+}
+
+.blog-brand small {
+	display: block;
+	color: var(--blue-bright);
+	font-family: "DM Sans", sans-serif;
+	font-size: 0.58rem;
+	letter-spacing: 0.18em;
+}
+
+.blog-home-link,
+.blog-back-link,
+.blog-footer a {
+	color: var(--blue-bright);
+	font-size: 0.9rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.blog-home-link:hover,
+.blog-back-link:hover,
+.blog-footer a:hover,
+.blog-read-link:hover {
+	color: var(--ink);
+}
+
+.blog-main {
+	min-height: calc(100vh - 190px);
+	padding-top: clamp(56px, 9vw, 104px);
+	padding-bottom: 80px;
+}
+
+.blog-intro {
+	max-width: 700px;
+	margin-bottom: 50px;
+}
+
+.blog-eyebrow {
+	margin-bottom: 14px;
+	color: var(--blue-bright);
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+}
+
+.blog-intro h1,
+.blog-article-header h1 {
+	margin: 0;
+	font-size: clamp(2.6rem, 8vw, 5rem);
+	font-weight: 800;
+	letter-spacing: -0.065em;
+	line-height: 1.05;
+}
+
+.blog-intro > p:last-child,
+.blog-card > p:not(.blog-card-date),
+.blog-empty p,
+.blog-article-description {
+	max-width: 650px;
+	margin-top: 18px;
+	font-size: 1.05rem;
+}
+
+.blog-posts {
+	display: grid;
+	gap: 16px;
+}
+
+.blog-card,
+.blog-empty {
+	padding: clamp(22px, 4vw, 34px);
+	border: 1px solid var(--line);
+	border-radius: 10px;
+	background: rgba(12, 25, 42, 0.72);
+}
+
+.blog-card-date {
+	margin: 0 0 10px;
+	color: var(--blue-bright);
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.blog-card h2 {
+	margin: 0;
+	font-size: clamp(1.35rem, 4vw, 1.8rem);
+	letter-spacing: -0.035em;
+}
+
+.blog-card h2 a {
+	color: var(--ink);
+	text-decoration: none;
+}
+
+.blog-card h2 a:hover {
+	color: var(--blue-bright);
+}
+
+.blog-card > p:not(.blog-card-date) {
+	margin-bottom: 14px;
+	font-size: 0.94rem;
+}
+
+.blog-read-link {
+	color: var(--blue-bright);
+	font-size: 0.9rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.blog-empty h2 {
+	margin: 0;
+	font-size: 1.4rem;
+}
+
+.blog-article-main {
+	max-width: 820px;
+}
+
+.blog-article-header {
+	padding-bottom: 34px;
+	border-bottom: 1px solid var(--line);
+}
+
+.blog-back-link {
+	display: inline-block;
+	margin-bottom: 36px;
+}
+
+.blog-article-header h1 {
+	font-size: clamp(2.3rem, 7vw, 4.2rem);
+}
+
+.blog-article-description {
+	margin-bottom: 0;
+}
+
+.blog-article-content {
+	padding-top: 18px;
+	color: #c1cee0;
+	font-size: 1.05rem;
+	line-height: 1.85;
+}
+
+.blog-article-content h2,
+.blog-article-content h3 {
+	margin-top: 2em;
+	color: var(--ink);
+	letter-spacing: -0.035em;
+	line-height: 1.25;
+}
+
+.blog-article-content a {
+	color: var(--blue-bright);
+	text-underline-offset: 3px;
+}
+
+.blog-article-content img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
+}
+
+.blog-footer {
+	display: flex;
+	min-height: 104px;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	border-top: 1px solid var(--line);
+}
+
+.blog-footer p {
+	margin: 0;
+	font-size: 0.76rem;
+}
+
+@media (max-width: 575.98px) {
+	.blog-header,
+	.blog-main,
+	.blog-footer {
+		width: min(100% - 36px, 980px);
+	}
+
+	.blog-home-link {
+		font-size: 0.8rem;
+	}
+
+	.blog-footer {
+		align-items: flex-start;
+		flex-direction: column;
+		justify-content: center;
+		padding: 20px 0;
+	}
+}

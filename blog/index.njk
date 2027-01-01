@@ -1,0 +1,62 @@
+---
+permalink: /blog/index.html
+title: Blog | Emmanuel Fajumo
+description: Practical notes on web development, WordPress, and building better websites.
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{ title }}</title>
+	<meta name="description" content="{{ description }}">
+	<meta name="robots" content="index, follow">
+	<link rel="canonical" href="https://emmanuelfajumo.com.ng/blog/">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
+	<link rel="stylesheet" href="/blog/blog.css">
+</head>
+<body class="blog-page">
+	<header class="blog-header">
+		<a class="blog-brand" href="/" aria-label="Emmanuel Fajumo home">
+			<span class="blog-brand-mark" aria-hidden="true">F</span>
+			<span>Fajumo <small>DEV</small></span>
+		</a>
+		<a class="blog-home-link" href="/">Back to portfolio <span aria-hidden="true">↗</span></a>
+	</header>
+
+	<main class="blog-main">
+		<section class="blog-intro" aria-labelledby="blog-title">
+			<p class="blog-eyebrow">IDEAS, NOTES &amp; LESSONS</p>
+			<h1 id="blog-title">The Blog</h1>
+			<p>Practical thoughts on building websites, working with WordPress, and making the web work better for business.</p>
+		</section>
+
+		<section class="blog-posts" aria-label="Articles">
+			{% if collections.posts.length %}
+				{% for post in collections.posts %}
+					<article class="blog-card">
+						<p class="blog-card-date"><time datetime="{{ post.date | dateIso }}">{{ post.date | readableDate }}</time></p>
+						<h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+						<p>{{ post.data.description }}</p>
+						<a class="blog-read-link" href="{{ post.url }}">Read article <span aria-hidden="true">→</span></a>
+					</article>
+				{% endfor %}
+			{% else %}
+				<div class="blog-empty">
+					<h2>New articles are on the way.</h2>
+					<p>Check back soon for practical notes on websites, WordPress, and web development.</p>
+				</div>
+			{% endif %}
+		</section>
+	</main>
+
+	<footer class="blog-footer">
+		<a href="/">← Back to Emmanuel's portfolio</a>
+		<p>© 2026 Emmanuel Fajumo</p>
+	</footer>
+</body>
+</html>

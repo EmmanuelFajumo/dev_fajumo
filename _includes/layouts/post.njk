@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{ title }} | Emmanuel Fajumo</title>
+	<meta name="description" content="{{ description }}">
+	<meta name="author" content="Emmanuel Fajumo">
+	<meta name="robots" content="index, follow">
+	<meta property="og:type" content="article">
+	<meta property="og:title" content="{{ title }}">
+	<meta property="og:description" content="{{ description }}">
+	<meta property="og:url" content="https://emmanuelfajumo.com.ng{{ page.url }}">
+	<meta property="article:published_time" content="{{ date | dateIso }}">
+	<link rel="canonical" href="https://emmanuelfajumo.com.ng{{ page.url }}">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
+	<link rel="stylesheet" href="/blog/blog.css">
+</head>
+<body class="blog-page">
+	<header class="blog-header">
+		<a class="blog-brand" href="/" aria-label="Emmanuel Fajumo home">
+			<span class="blog-brand-mark" aria-hidden="true">F</span>
+			<span>Fajumo <small>DEV</small></span>
+		</a>
+		<a class="blog-home-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
+	</header>
+
+	<main class="blog-main blog-article-main">
+		<article class="blog-article">
+			<header class="blog-article-header">
+				<a class="blog-back-link" href="/blog/">← All articles</a>
+				<p class="blog-card-date"><time datetime="{{ date | dateIso }}">{{ date | readableDate }}</time></p>
+				<h1>{{ title }}</h1>
+				<p class="blog-article-description">{{ description }}</p>
+			</header>
+			<div class="blog-article-content">
+				{{ content | safe }}
+			</div>
+		</article>
+	</main>
+
+	<footer class="blog-footer">
+		<a href="/">← Back to Emmanuel's portfolio</a>
+		<p>© 2026 Emmanuel Fajumo</p>
+	</footer>
+</body>
+</html>
