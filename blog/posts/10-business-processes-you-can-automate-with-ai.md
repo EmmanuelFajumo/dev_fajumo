@@ -5,6 +5,7 @@ description: "Discover 10 business processes you can automate with AI in 2027, f
 permalink: /blog/10-business-processes-you-can-automate-with-ai/
 keywords: "AI business automation, business processes to automate with AI, AI automation for small businesses, AI business tools, business process automation, AI agents for business, AI workflow automation"
 category: "AI & Automation"
+author: Emmanuel Fajumo
 tags:
   - Artificial Intelligence
   - Business Automation

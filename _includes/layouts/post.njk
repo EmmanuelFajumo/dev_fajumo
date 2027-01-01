@@ -75,22 +75,53 @@
 	{% include "partials/site-header.njk" %}
 
 	<main class="blog-main blog-article-main">
-		<article class="blog-article">
-			<header class="blog-article-header">
+		<header class="blog-post-hero">
+			{% if image %}
+			<img class="blog-post-hero-image" src="{{ image }}" alt="" aria-hidden="true" width="1200" height="630" fetchpriority="high">
+			{% endif %}
+			<div class="blog-post-hero-content">
 				<a class="blog-back-link" href="/blog/">← All articles</a>
-				<p class="blog-card-date"><time datetime="{{ date | dateIso }}">{{ date | readableDate }}</time></p>
+				{% if category %}<p class="blog-post-category">{{ category }}</p>{% endif %}
 				<h1>{{ title }}</h1>
 				<p class="blog-article-description">{{ description }}</p>
-				{% if image %}
-				<figure class="blog-featured-image">
-					<img src="{{ image }}" alt="{{ imageAlt }}" width="1200" height="630" fetchpriority="high">
-				</figure>
-				{% endif %}
-			</header>
+				<div class="blog-post-meta">
+					<span>{{ author or "Emmanuel Fajumo" }}</span>
+					<time datetime="{{ date | dateIso }}">{{ date | readableDate }}</time>
+				</div>
+			</div>
+		</header>
+		<div class="blog-post-body">
 			<div class="blog-article-content">
 				{{ content | safe }}
 			</div>
-		</article>
+			<aside class="blog-post-sidebar" aria-label="Contact">
+				<div class="blog-sidebar-card">
+					<p class="blog-sidebar-eyebrow">PUT YOUR IDEAS TO WORK</p>
+					<h2>Need help applying this?</h2>
+					<p>Let’s talk through a practical website, workflow or technology solution for your business.</p>
+					<a class="blog-sidebar-link" href="/#contact">Start a conversation <span aria-hidden="true">→</span></a>
+				</div>
+			</aside>
+		</div>
+		{% if collections.posts.length > 1 %}
+		<section class="blog-related" aria-labelledby="blog-related-title">
+			<div class="blog-related-heading">
+				<div>
+					<p class="blog-eyebrow">MORE TO EXPLORE</p>
+					<h2 id="blog-related-title">Related articles</h2>
+				</div>
+				<a class="blog-read-link" href="/blog/">View all articles <span aria-hidden="true">→</span></a>
+			</div>
+			<div class="blog-posts blog-related-grid">
+				{% for relatedPost in collections.posts %}
+					{% if relatedPost.url != page.url %}
+						{% set post = relatedPost %}
+						{% include "partials/blog-card.njk" %}
+					{% endif %}
+				{% endfor %}
+			</div>
+		</section>
+		{% endif %}
 	</main>
 
 	{% set footerCtaHref = "/#contact" %}
