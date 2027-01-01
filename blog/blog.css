@@ -73,6 +73,29 @@
 	background: rgba(12, 25, 42, 0.72);
 }
 
+.blog-card-image {
+	display: block;
+	margin: 0 0 22px;
+	overflow: hidden;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+}
+
+.blog-card-image img,
+.blog-featured-image img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+}
+
+.blog-featured-image {
+	margin: 28px 0 0;
+	overflow: hidden;
+	border: 1px solid var(--line);
+	border-radius: 10px;
+}
+
 .blog-card-date {
 	margin: 0 0 10px;
 	color: var(--blue-bright);

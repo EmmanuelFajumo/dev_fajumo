@@ -16,7 +16,7 @@ eleventyExcludeFromCollections: true
 	{% for post in collections.posts %}
 	<url>
 		<loc>https://emmanuelfajumo.com.ng{{ post.url }}</loc>
-		<lastmod>{{ post.date | dateIso }}</lastmod>
+		<lastmod>{{ (post.data.updated or post.date) | dateIso }}</lastmod>
 	</url>
 	{% endfor %}
 </urlset>

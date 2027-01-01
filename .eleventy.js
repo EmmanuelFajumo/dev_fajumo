@@ -14,6 +14,7 @@ module.exports = function (eleventyConfig) {
 		}).format(new Date(value))
 	);
 	eleventyConfig.addFilter("dateIso", (value) => new Date(value).toISOString().slice(0, 10));
+	eleventyConfig.addFilter("json", (value) => JSON.stringify(value));
 
 	[
 		"about.html",
